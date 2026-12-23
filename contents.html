@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#18221f">
+  <meta name="description" content="Read The Art of Just Getting By: When Survival Becomes Your Identity by Bradley Hobbs. Explore the introduction, four parts, sixteen chapters, and epilogue.">
+  <title>Contents | The Art of Just Getting By</title>
+  <style>
+    :root {
+      --ink: #26312d;
+      --muted: #68736c;
+      --paper: #f5f2eb;
+      --surface: #fffdf8;
+      --forest: #1d3029;
+      --forest-soft: #2b4439;
+      --gold: #b89a62;
+      --line: #e4ded1;
+      --shadow: 0 18px 50px rgba(31, 42, 36, .09);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+    }
+    a { color: inherit; }
+    .masthead {
+      position: relative;
+      overflow: hidden;
+      padding: 76px 22px 68px;
+      color: #f8f5ed;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(184,154,98,.2), transparent 55%),
+        linear-gradient(145deg, #17251f, #263c31 62%, #182820);
+    }
+    .masthead::after {
+      position: absolute;
+      inset: auto 0 0;
+      height: 4px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      content: "";
+    }
+    .eyebrow {
+      margin: 0 0 16px;
+      color: #d7c39a;
+      font: 700 .72rem/1.4 Arial, sans-serif;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 900px;
+      margin: 0 auto;
+      font-size: clamp(2.25rem, 6vw, 4.4rem);
+      line-height: 1.08;
+      letter-spacing: .035em;
+      font-weight: 500;
+    }
+    .subtitle {
+      margin: 19px 0 8px;
+      color: #e0d8c8;
+      font-size: clamp(1.05rem, 2.5vw, 1.35rem);
+      font-style: italic;
+    }
+    .author {
+      margin: 22px 0 0;
+      color: #d7c39a;
+      font: 600 .8rem/1.5 Arial, sans-serif;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .topnav {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      padding: 15px 20px;
+      background: #17251f;
+      border-top: 1px solid rgba(255,255,255,.09);
+    }
+    .topnav a {
+      padding: 7px 15px;
+      border: 1px solid rgba(215,195,154,.35);
+      border-radius: 2px;
+      color: #eee7d9;
+      font: 600 .72rem Arial, sans-serif;
+      letter-spacing: .1em;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: background .2s ease, color .2s ease;
+    }
+    .topnav a:hover, .topnav a:focus-visible {
+      color: #17251f;
+      background: #d7c39a;
+      outline: none;
+    }
+    main {
+      width: min(940px, calc(100% - 36px));
+      margin: 54px auto 76px;
+    }
+    .intro {
+      max-width: 680px;
+      margin: 0 auto 42px;
+      color: #59645d;
+      text-align: center;
+      font-size: 1.08rem;
+    }
+    .intro strong { color: var(--forest); }
+    .book-links {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 42px;
+    }
+    .book-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      padding: 19px 22px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      box-shadow: 0 6px 20px rgba(31,42,36,.035);
+      text-decoration: none;
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+    .book-link:hover, .book-link:focus-visible {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+      box-shadow: var(--shadow);
+      outline: none;
+    }
+    .book-link span:first-child { display: block; }
+    .book-link small {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--muted);
+      font: 700 .65rem Arial, sans-serif;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .book-link strong { color: var(--forest); font-size: 1.04rem; font-weight: 600; }
+    .arrow { color: var(--gold); font: 1.4rem Arial, sans-serif; }
+    .part {
+      margin: 0 0 28px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      box-shadow: 0 8px 28px rgba(31,42,36,.045);
+    }
+    .part-heading {
+      display: flex;
+      align-items: center;
+      gap: 17px;
+      padding: 21px 26px;
+      color: #f8f5ed;
+      background: var(--forest);
+    }
+    .part-number {
+      flex: 0 0 auto;
+      color: #d7c39a;
+      font: 700 .68rem Arial, sans-serif;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .part-heading h2 {
+      margin: 0;
+      font-size: clamp(1.12rem, 2.5vw, 1.45rem);
+      font-weight: 500;
+      line-height: 1.3;
+    }
+    .chapter-list { margin: 0; padding: 0; list-style: none; }
+    .chapter-list li + li { border-top: 1px solid #eee9df; }
+    .chapter-list a {
+      display: grid;
+      grid-template-columns: 48px 1fr 22px;
+      align-items: center;
+      gap: 12px;
+      padding: 17px 25px;
+      color: var(--ink);
+      text-decoration: none;
+      transition: background .18s ease, padding .18s ease;
+    }
+    .chapter-list a:hover, .chapter-list a:focus-visible {
+      padding-left: 30px;
+      background: #f8f5ee;
+      outline: none;
+    }
+    .chapter-no {
+      color: #a88a52;
+      font: 700 .72rem Arial, sans-serif;
+      letter-spacing: .08em;
+    }
+    .chapter-title { font-size: 1.02rem; }
+    .chapter-arrow { color: #a88a52; font: 1.1rem Arial, sans-serif; text-align: right; }
+    .continuation {
+      display: block;
+      margin-top: 3px;
+      color: var(--muted);
+      font: italic .82rem Georgia, serif;
+    }
+    .closing {
+      margin-top: 38px;
+      padding: 30px 25px;
+      border-top: 1px solid var(--gold);
+      border-bottom: 1px solid var(--gold);
+      color: var(--forest);
+      text-align: center;
+    }
+    .closing p { max-width: 620px; margin: 0 auto; font-size: 1.16rem; font-style: italic; }
+    footer {
+      padding: 27px 20px;
+      color: #d9d5c9;
+      background: #17251f;
+      text-align: center;
+      font: .75rem/1.7 Arial, sans-serif;
+      letter-spacing: .06em;
+    }
+    footer strong { color: #d7c39a; font-weight: 600; }
+    @media (max-width: 620px) {
+      .masthead { padding: 58px 18px 52px; }
+      main { margin-top: 38px; }
+      .book-links { grid-template-columns: 1fr; gap: 11px; }
+      .part-heading { padding: 18px; }
+      .chapter-list a { grid-template-columns: 39px 1fr 18px; gap: 8px; padding: 15px 16px; }
+      .chapter-list a:hover, .chapter-list a:focus-visible { padding-left: 19px; }
+      .chapter-title { font-size: .96rem; }
+      .topnav { flex-wrap: wrap; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <p class="eyebrow">A book by Bradley Hobbs</p>
+    <h1>THE ART OF<br>JUST GETTING BY</h1>
+    <p class="subtitle">When Survival Becomes Your Identity</p>
+    <p class="author">Bradley Hobbs</p>
+  </header>
+
+  <nav class="topnav" aria-label="Book navigation">
+    <a href="index.html">Home</a>
+    <a href="contents.html" aria-current="page">Contents</a>
+    <a href="intro.html">Introduction</a>
+  </nav>
+
+  <main>
+    <p class="intro">
+      A journey from recognizing the patterns of survival to rediscovering the freedom to live.
+      Begin with the <strong>Introduction</strong>, follow the four parts of the journey, and finish with the <strong>Epilogue</strong>.
+    </p>
+
+    <div class="book-links" aria-label="Opening and closing sections">
+      <a class="book-link" href="intro.html">
+        <span><small>Begin reading</small><strong>Introduction</strong></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="book-link" href="epilogue.html">
+        <span><small>Final reflection</small><strong>Epilogue</strong></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <section class="part" aria-labelledby="part-one">
+      <div class="part-heading">
+        <span class="part-number">Part One</span>
+        <h2 id="part-one">Recognizing Survivor Mode</h2>
+      </div>
+      <ol class="chapter-list">
+        <li><a href="chap1.html"><span class="chapter-no">01</span><span class="chapter-title">When Surviving Becomes Your Normal<span class="continuation">The Life You Learned to Endure · continued in the next reading</span></span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+        <li><a href="chap1-1.html"><span class="chapter-no">01B</span><span class="chapter-title">Chapter One Continued<span class="continuation">When Being Needed Becomes Who You Are</span></span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+        <li><a href="chap2.html"><span class="chapter-no">02</span><span class="chapter-title">The Exhaustion Nobody Sees</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+        <li><a href="chap3.html"><span class="chapter-no">03</span><span class="chapter-title">Always Strong, Rarely Rested</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+        <li><a href="chap4.html"><span class="chapter-no">04</span><span class="chapter-title">When You Forget What Living Feels Like</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+      </ol>
+    </section>
+
+    <section class="part" aria-labelledby="part-two">
+      <div class="part-heading">
+        <span class="part-number">Part Two</span>
+        <h2 id="part-two">Understanding What Survival Has Cost</h2>
+      </div>
+      <ol class="chapter-list" start="5">
+        <li><a href="chap5.html"><span class="chapter-no">05</span><span class="chapter-title">The Weight of Yesterday</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+        <li><a href="chap6.html"><span class="chapter-no">06</span><span class="chapter-title">Living While Carrying Grief</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+        <li><a href="chap7.html"><span class="chapter-no">07</span><span class="chapter-title">The Person Everyone Depends On</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+        <li><a href="chap8.html"><span class="chapter-no">08</span><span class="chapter-title">When Your Mind Never Gets to Rest</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+      </ol>
+    </section>
+
+    <section class="part" aria-labelledby="part-three">
+      <div class="part-heading">
+        <span class="part-number">Part Three</span>
+        <h2 id="part-three">Finding Your Way Back to Living</h2>
+      </div>
+      <ol class="chapter-list" start="9">
+        <li><a href="chap9.html"><span class="chapter-no">09</span><span class="chapter-title">You Are Allowed to Rest</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+        <li><a href="chap10.html"><span class="chapter-no">10</span><span class="chapter-title">Faith Beyond the Struggle</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+        <li><a href="chap11.hmlt"><span class="chapter-no">11</span><span class="chapter-title">Releasing the Need to Control Everything</span><span class="continuation">Current repository filename: chap11.hmlt</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+        <li><a href="chap12.html"><span class="chapter-no">12</span><span class="chapter-title">Rediscovering Joy Without Guilt</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+      </ol>
+    </section>
+
+    <section class="part" aria-labelledby="part-four">
+      <div class="part-heading">
+        <span class="part-number">Part Four</span>
+        <h2 id="part-four">Learning to Live Again</h2>
+      </div>
+      <ol class="chapter-list" start="13">
+        <li><a href="chap13.html"><span class="chapter-no">13</span><span class="chapter-title">More Than What Happened to You</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+        <li><a href="chap14.html"><span class="chapter-no">14</span><span class="chapter-title">Building a Life Beyond Survival</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+        <li><a href="chap15.html"><span class="chapter-no">15</span><span class="chapter-title">When Tomorrow Becomes Something to Look Forward To</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+        <li><a href="chap16.html"><span class="chapter-no">16</span><span class="chapter-title">The Life You Were Still Meant to Live</span><span class="chapter-arrow" aria-hidden="true">›</span></a></li>
+      </ol>
+    </section>
+
+    <a class="book-link" href="epilogue.html">
+      <span><small>Closing words</small><strong>Epilogue · You Were Meant to Live, Not Just Make It Through</strong></span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
+
+    <div class="closing">
+      <p>“You were never meant to spend your entire life just getting by. You were meant to live.”</p>
+    </div>
+  </main>
+
+  <footer>
+    <strong>THE ART OF JUST GETTING BY</strong><br>
+    When Survival Becomes Your Identity<br>
+    © <span id="year"></span> Bradley Hobbs. All rights reserved.
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
