@@ -1,1 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18221f">
+  <meta name="description" content="Discover The Art of Just Getting By by Bradley Hobbs, a thoughtful journey from survival mode toward rest, faith, renewed joy, and a life beyond endurance.">
+  <title>About the Book | The Art of Just Getting By</title>
+  <style>
+    :root {
+      --forest: #1d3029;
+      --forest-deep: #17251f;
+      --gold: #b89a62;
+      --paper: #f5f2eb;
+      --surface: #fffdf8;
+      --ink: #26312d;
+      --muted: #68736c;
+      --line: #e4ded1;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.75;
+    }
+    a { color: inherit; }
+    .hero {
+      padding: 68px 22px 62px;
+      color: #f8f5ed;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(184,154,98,.2), transparent 58%),
+        linear-gradient(145deg, #17251f, #2b4439 65%, #182820);
+      border-bottom: 4px solid var(--gold);
+    }
+    .eyebrow {
+      margin: 0 0 14px;
+      color: #d7c39a;
+      font: 700 .7rem/1.5 Arial, sans-serif;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 850px;
+      margin: 0 auto;
+      font-size: clamp(2.2rem, 6vw, 4.2rem);
+      font-weight: 500;
+      line-height: 1.08;
+      letter-spacing: .035em;
+    }
+    .subtitle {
+      margin: 18px 0 8px;
+      color: #e0d8c8;
+      font-size: clamp(1.05rem, 2.5vw, 1.35rem);
+      font-style: italic;
+    }
+    .author {
+      margin: 20px 0 0;
+      color: #d7c39a;
+      font: 600 .78rem Arial, sans-serif;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 14px 18px;
+      background: var(--forest-deep);
+    }
+    nav a {
+      padding: 7px 14px;
+      border: 1px solid rgba(215,195,154,.34);
+      color: #eee7d9;
+      font: 600 .7rem Arial, sans-serif;
+      letter-spacing: .1em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+    nav a:hover, nav a:focus-visible { color: var(--forest-deep); background: #d7c39a; outline: none; }
+    main { width: min(1080px, calc(100% - 36px)); margin: 56px auto 76px; }
+    .book-intro {
+      display: grid;
+      grid-template-columns: minmax(250px, .82fr) minmax(0, 1.18fr);
+      align-items: center;
+      gap: clamp(32px, 6vw, 76px);
+    }
+    .cover-wrap {
+      max-width: 430px;
+      margin: 0 auto;
+      padding: 12px;
+      background: #e9e2d4;
+      border: 1px solid #d9cfbc;
+      box-shadow: 0 24px 55px rgba(31,42,36,.17);
+    }
+    .cover-wrap img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2 / 3;
+      object-fit: cover;
+      background: #d8d0c2;
+    }
+    .section-label {
+      margin: 0 0 10px;
+      color: #9b7d49;
+      font: 700 .68rem Arial, sans-serif;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    h2 {
+      margin: 0 0 18px;
+      color: var(--forest);
+      font-size: clamp(1.8rem, 3.6vw, 2.65rem);
+      font-weight: 500;
+      line-height: 1.2;
+    }
+    .lead { color: #48564d; font-size: clamp(1.08rem, 2vw, 1.23rem); }
+    .book-intro p { margin-top: 0; }
+    .quote {
+      margin: 28px 0 0;
+      padding: 19px 22px;
+      border-left: 3px solid var(--gold);
+      color: var(--forest);
+      background: rgba(255,253,248,.72);
+      font-size: 1.12rem;
+      font-style: italic;
+    }
+    .section {
+      margin-top: 76px;
+      padding-top: 42px;
+      border-top: 1px solid var(--line);
+    }
+    .section-heading { max-width: 700px; margin: 0 auto 34px; text-align: center; }
+    .section-heading p:last-child { color: var(--muted); }
+    .journey {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .journey-card {
+      padding: 24px 25px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      box-shadow: 0 7px 22px rgba(31,42,36,.035);
+    }
+    .journey-card .number {
+      color: #a88a52;
+      font: 700 .67rem Arial, sans-serif;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .journey-card h3 {
+      margin: 9px 0 9px;
+      color: var(--forest);
+      font-size: 1.25rem;
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .journey-card p { margin: 0; color: #5d685f; font-size: .96rem; }
+    .themes {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 13px;
+    }
+    .theme {
+      padding: 20px 18px;
+      border-top: 2px solid var(--gold);
+      background: var(--surface);
+      text-align: center;
+    }
+    .theme strong { display: block; color: var(--forest); font-size: 1.05rem; font-weight: 600; }
+    .theme span { display: block; margin-top: 5px; color: var(--muted); font-size: .88rem; }
+    .closing {
+      margin-top: 70px;
+      padding: 42px 25px;
+      color: #f8f5ed;
+      background: linear-gradient(135deg, var(--forest-deep), var(--forest));
+      text-align: center;
+      border-bottom: 3px solid var(--gold);
+    }
+    .closing p {
+      max-width: 720px;
+      margin: 0 auto 22px;
+      color: #eee7d9;
+      font-size: clamp(1.2rem, 2.5vw, 1.55rem);
+      font-style: italic;
+    }
+    .actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+    .actions a {
+      display: inline-block;
+      padding: 11px 19px;
+      border: 1px solid #d7c39a;
+      color: #f8f5ed;
+      font: 700 .7rem Arial, sans-serif;
+      letter-spacing: .12em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+    .actions a.primary { color: var(--forest-deep); background: #d7c39a; }
+    footer {
+      padding: 26px 18px;
+      color: #d9d5c9;
+      background: var(--forest-deep);
+      text-align: center;
+      font: .73rem/1.8 Arial, sans-serif;
+      letter-spacing: .05em;
+    }
+    footer strong { color: #d7c39a; }
+    @media (max-width: 720px) {
+      .hero { padding: 54px 18px 48px; }
+      main { margin-top: 38px; }
+      .book-intro { grid-template-columns: 1fr; gap: 35px; }
+      .cover-wrap { width: min(78%, 360px); }
+      .journey { grid-template-columns: 1fr; }
+      .themes { grid-template-columns: 1fr; }
+      .section { margin-top: 54px; padding-top: 32px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">A thoughtful journey beyond survival</p>
+    <h1>THE ART OF<br>JUST GETTING BY</h1>
+    <p class="subtitle">When Survival Becomes Your Identity</p>
+    <p class="author">Bradley Hobbs</p>
+  </header>
 
+  <nav aria-label="Book navigation">
+    <a href="contents.html">Table of Contents</a>
+    <a href="intro.html">Read the Introduction</a>
+    <a href="epilogue.html">Epilogue</a>
+  </nav>
+
+  <main>
+    <section class="book-intro" aria-labelledby="about-title">
+      <div class="cover-wrap">
+        <img src="images/C97535B9-1524-4B8B-8767-B651FB6F87C8.png" alt="Front cover of The Art of Just Getting By by Bradley Hobbs, showing a man seated beneath a golden sunset.">
+      </div>
+      <div>
+        <p class="section-label">About the book</p>
+        <h2 id="about-title">There is more to life than making it through.</h2>
+        <p class="lead">Some people become so practiced at carrying responsibility, managing disappointment, and finding the strength to continue that survival begins to feel like a permanent way of life.</p>
+        <p>From the outside, they may appear capable and dependable. They keep showing up, care for the people around them, solve problems, and meet the demands of another day. Beneath that steady appearance, however, there may be an exhaustion nobody sees, grief that has never found room to breathe, a mind that rarely becomes quiet, and a growing distance from the joy they once knew.</p>
+        <p><strong>The Art of Just Getting By</strong> explores what happens when endurance becomes an identity. Through sixteen chapters, an introduction, and an epilogue, Bradley Hobbs considers the emotional, relational, and spiritual patterns that can keep a person living in survival mode long after the immediate crisis has passed.</p>
+        <p>This is not a promise of a life without hardship. Rather, this is an invitation to recognize what survival has required, understand what those patterns may have cost, and begin making room for a fuller way of living.</p>
+        <blockquote class="quote">You were never meant to spend your entire life recovering from what you have endured. There is still a life waiting for you to live.</blockquote>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="journey-title">
+      <div class="section-heading">
+        <p class="section-label">The journey through the book</p>
+        <h2 id="journey-title">Four movements toward living again</h2>
+        <p>The chapters move from recognition, through honest understanding, toward the practical and spiritual work of building a life beyond survival.</p>
+      </div>
+      <div class="journey">
+        <article class="journey-card">
+          <span class="number">Part One · Chapters 1–4</span>
+          <h3>Recognizing Survivor Mode</h3>
+          <p>Explore the habits of endurance, unseen exhaustion, the pressure to remain strong, and the gradual loss of connection with the experience of truly living.</p>
+        </article>
+        <article class="journey-card">
+          <span class="number">Part Two · Chapters 5–8</span>
+          <h3>Understanding What Survival Has Cost</h3>
+          <p>Consider the influence of yesterday, the presence of grief, the weight of being everyone's dependable person, and the strain of a mind that never seems to rest.</p>
+        </article>
+        <article class="journey-card">
+          <span class="number">Part Three · Chapters 9–12</span>
+          <h3>Finding Your Way Back to Living</h3>
+          <p>Rediscover the permission to rest, a faith that reaches beyond struggle, freedom from the need to control every outcome, and the ability to welcome joy without guilt.</p>
+        </article>
+        <article class="journey-card">
+          <span class="number">Part Four · Chapters 13–16</span>
+          <h3>Learning to Live Again</h3>
+          <p>Separate identity from painful history, build healthier patterns, begin looking toward tomorrow with expectation, and recognize the life that remains ahead.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="themes-title">
+      <div class="section-heading">
+        <p class="section-label">At the heart of these pages</p>
+        <h2 id="themes-title">What the book invites you to reconsider</h2>
+      </div>
+      <div class="themes">
+        <div class="theme"><strong>Rest without guilt</strong><span>Your value reaches beyond what you accomplish.</span></div>
+        <div class="theme"><strong>Identity beyond the past</strong><span>Your experiences matter, but they do not tell your entire story.</span></div>
+        <div class="theme"><strong>Faith beyond crisis</strong><span>Your relationship with God can include gratitude, peace, growth, and joy.</span></div>
+        <div class="theme"><strong>Healthy responsibility</strong><span>Being dependable does not require neglecting your own needs.</span></div>
+        <div class="theme"><strong>Room for grief</strong><span>Loss deserves compassion, patience, and space within the journey.</span></div>
+        <div class="theme"><strong>Hope for tomorrow</strong><span>The future can become more than another day to endure.</span></div>
+      </div>
+    </section>
+
+    <section class="closing" aria-label="Begin reading">
+      <p>Survival may explain how you made your way through yesterday. It does not have to determine how you experience tomorrow.</p>
+      <div class="actions">
+        <a class="primary" href="contents.html">Explore the chapters</a>
+        <a href="intro.html">Begin reading</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>THE ART OF JUST GETTING BY</strong><br>
+    When Survival Becomes Your Identity<br>
+    © <span id="year"></span> Bradley Hobbs. All rights reserved.
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
