@@ -238,3 +238,45 @@
   }
   .hero-image { width: 100%; object-fit: contain; }
 }
+
+
+/* Final homepage hero: show the complete banner artwork at every viewport */
+html, body { max-width: 100%; overflow-x: hidden; }
+header.hero {
+  display: block !important;
+  position: relative !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  overflow: hidden !important;
+  background: var(--forest);
+}
+header.hero::before,
+header.hero::after { display: none !important; content: none !important; }
+header.hero > img.hero-image {
+  position: static !important;
+  inset: auto !important;
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+}
+/* The cover artwork already contains the title, subtitle, and author.
+   Keep the homepage from repeating those elements in a second hero panel. */
+.hero-copy,
+.hero-intro { display: none !important; }
+@media (max-width: 900px) {
+  header.hero, header.hero > img.hero-image {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+}
