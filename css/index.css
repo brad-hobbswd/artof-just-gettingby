@@ -280,3 +280,26 @@ header.hero > img.hero-image {
     min-height: 0 !important;
   }
 }
+
+
+/* Homepage actions sit directly below the banner; no repeated title block */
+.hero-actions-below {
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  padding: 24px 20px 12px;
+  background: var(--cream);
+}
+.hero-actions-below .button {
+  min-width: 205px;
+  text-align: center;
+}
+@media (max-width: 520px) {
+  .hero-actions-below {
+    gap: 10px;
+    padding: 20px 16px 8px;
+  }
+  .hero-actions-below .button {
+    width: min(100%, 320px);
+  }
+}
